@@ -1,4 +1,6 @@
-# Welcome to the [MajorMUD](..) wiki!
+# Welcome
+
+Welcome to the [MajorMUD](..) wiki!
 
 "MajorMUD - Realm of Legends" was the most popular and heroic text-based fantasy adventure game on the Web. With the promise of battling dragons and thieves and setting out on dangerous quests, the game had become an addiction for thousands of players on the Worldgroup and Major BBS platforms around the world.
 
