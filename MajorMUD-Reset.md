@@ -1,9 +1,7 @@
-# MajorMUD Reset
-
 If you do not understand the difference between these two options and you just know that you want a complete 'MajorMUD reset' then take a full backup of 
 your system and choose the second option: full reset.
 
-## Partial Reset
+# Partial Reset
 
 If you wish to reset all of the users on your board while maintaining the current map environment, follow these steps:
 
@@ -20,7 +18,7 @@ Only choose this option if you *KNOW WHAT YOU ARE DOING* and know that you want 
 7) Immediately following `C`, choose `CP` to clear all the saved profile information. NOTE: This must also be done prior to anyone creating new characters.
 8) Choose `R` to re-index the limited items from the sysop menu.
 
-## Full Reset
+# Full Reset
 
 If you wish to completely reset and start from scratch, follow these steps:
 
