@@ -2,6 +2,8 @@
 
 Welcome to the [MajorMUD](..) wiki!
 
+# MajorMUD
+
 "MajorMUD - Realm of Legends" was the most popular and heroic text-based fantasy adventure game on the Web. With the promise of battling dragons and thieves and setting out on dangerous quests, the game had become an addiction for thousands of players on the Worldgroup and Major BBS platforms around the world.
 
 The game takes place in a World or Realm, in which monsters, creatures and other heinous beings abound. Players try to navigate through this world, finding ways to become more powerful and able to do more heroic actions as they go on adventures and quests.
@@ -13,8 +15,6 @@ Unique in the MUD world, MajorMUD has been touted by players and BBS Sysops alik
 This unparalleled balance and fairness keeps many players glued to their computer screens, traveling through a world that is neither too hard nor too easy to navigate - even though treachery and intrigue awaits around each corner.
 
 Players especially enjoy MajorMUD because the Realm enlarges with each Module that is released. As the world enlarges, new adventures and quests are introduced, and new powers are granted to player's characters.
-
-# MajorMUD
 
 ## MajorMUD Resources
 
