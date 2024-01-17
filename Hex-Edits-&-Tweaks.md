@@ -1,6 +1,4 @@
-# Hex Edits & Codec of Twinks
-
-## Hex Edits
+# Hex Edits
 
 If you wish to do custom editing of your MUD it is highly recommended that you apply the following patches.
 
@@ -38,7 +36,7 @@ Open `WCCMMUD.DLL` in the hex editor of your choice.
 | `0008FD9F` | `45 4449 5445 44` | `53 5953 4F50 00` | Changes EDITED to SYSOP |
 | `0008BCC5` | `6C 616E 6365` | `77 6172 657A` | Changes SYS LANCE to SYS WAREZ |
 
-## Codec of Twinks
+# Codec of Twinks
 
 The codec of twinks is a hidden Sysop option in the `WCCMMUD.INI` configuration file. With this option enabled you will have access to an additional array of Sysop commands.
 
@@ -48,7 +46,7 @@ To enable this option edit or create the file `WCCMMUD.INI` in your main BBS fol
 CODEC_OF_TWINKS=78
 ```
 
-### Additional Commands
+## Additional Commands
 
 The following is a list of additional commands that are added by the codec of twinks:
 
@@ -57,7 +55,7 @@ The following is a list of additional commands that are added by the codec of tw
 - `SYS GOD <character> ABILITIES` - list a users quest flags (i.e. what they have completed)
 - `SYS TWEAK` and `SYS EDIT CLEAR` - tweak the statistics of everyone simultaneously, or reset all edits to this
 
-### Room 238 Map 1
+## Room 238 Map 1
 
 There are also commands that require you to be located in a specific room in order for them to work:
 
@@ -68,7 +66,7 @@ There are also commands that require you to be located in a specific room in ord
 - `MAGE<1-3>` - ???
 - `LEARN SPELL` - learn spells: combat fury, judgement of doom, negate magic, Eye of Magnus, bigheal, death gaze, globe of invulnerability, sphere of isolation
 
-### Sysop Support Chamber
+## Sysop Support Chamber
 
 You can start monster invasions, which can be summoned at max once per day from the Support Chamber:
 
